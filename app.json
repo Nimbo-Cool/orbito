@@ -1,13 +1,13 @@
 {
   "expo": {
-    "name": "好友雷達",
-    "slug": "friendradar",
+    "name": "Orbito",
+    "slug": "orbito",
     "version": "0.1.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "android": {
-      "package": "com.nimbo.friendradar",
+      "package": "com.nimbo.orbito",
       "versionCode": 1,
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",

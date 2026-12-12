@@ -2,7 +2,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 
 export type Mode = 'saver' | 'normal';
 export type Prefs = { mode: Mode; ghost: boolean };
-const KEY = 'friendradar.prefs';
+const KEY = 'orbito.prefs';
 const DEFAULTS: Prefs = { mode: 'normal', ghost: false };
 
 export async function loadPrefs(): Promise<Prefs> {

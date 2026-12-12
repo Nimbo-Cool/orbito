@@ -1,4 +1,4 @@
-# 好友雷達（Zenly 風格好友定位）
+# Orbito（Zenly 風格好友定位）
 
 Expo SDK 58 + Firebase（免費 Spark 方案即可）。Android 優先。
 
@@ -25,7 +25,7 @@ Expo SDK 58 + Firebase（免費 Spark 方案即可）。Android 優先。
 
 1. 把整個資料夾推到私人 repo
 2. GitHub → Actions → 「打包 Android」→ Run workflow
-3. 跑完到該次執行頁面最下面下載 `friendradar-android`，裡面有 APK 和 AAB
+3. 跑完到該次執行頁面最下面下載 `orbito-android`，裡面有 APK 和 AAB
 
 沒設金鑰時用 debug 簽章，APK 可以直接裝；要上 Google Play 請先做「3. 上傳金鑰」。
 
@@ -43,7 +43,7 @@ APK 在 `android/app/build/outputs/apk/release/`，AAB 用 `gradlew bundleReleas
 ## 3. 上傳金鑰（只做一次，檔案和密碼自己保管好）
 
 ```
-keytool -genkeypair -v -keystore friendradar-upload.jks -alias upload -keyalg RSA -keysize 2048 -validity 10000
+keytool -genkeypair -v -keystore orbito-upload.jks -alias upload -keyalg RSA -keysize 2048 -validity 10000
 ```
 
 - 雲端打包：repo → Settings → Secrets and variables → Actions，新增
@@ -59,7 +59,7 @@ keytool -genkeypair -v -keystore friendradar-upload.jks -alias upload -keyalg RS
    - **位置權限聲明（背景定位）**：
      - 核心功能說明：讓使用者把即時位置分享給自己用邀請碼加入的好友，App 關閉時也能更新
      - 示範影片（30 秒內，上傳 YouTube 不公開）：開 App → 跳出「背景位置分享」說明 → 按同意 → 系統權限選「一律允許」→ 關掉 App → 另一支手機地圖上的位置有更新
-   - **前景服務聲明**：類型選「位置」，用同一支影片，說明通知列會一直顯示「好友雷達分享中」
+   - **前景服務聲明**：類型選「位置」，用同一支影片，說明通知列會一直顯示「Orbito分享中」
 3. 測試 → 內部測試 → 建立版本 → 上傳 AAB → 加入測試人員 Email 名單
 4. 把「加入測試」連結傳給朋友
 

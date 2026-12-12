@@ -308,7 +308,7 @@ function MainScreen({ profile, setProfile, onDeleted }: { profile: Profile; setP
       {/* Google Play 規定：要背景定位前必須先顯示這段明確說明 */}
       <Sheet visible={disclosure} title="背景位置分享" onClose={() => setDisclosure(false)}>
         <Text style={st.body}>
-          好友雷達會在背景收集你的位置資料，就算 App 已關閉或沒有在使用，也會把位置和電量分享給你加入的好友，讓他們在地圖上看到你。
+          Orbito會在背景收集你的位置資料，就算 App 已關閉或沒有在使用，也會把位置和電量分享給你加入的好友，讓他們在地圖上看到你。
           {'\n\n'}位置只會給你的好友看，你隨時可以在設定裡切成隱身或停止分享。
           {'\n\n'}下一步請在系統設定選「一律允許」。
         </Text>
@@ -391,7 +391,7 @@ function AddFriend({ name }: { name: string }) {
       <Row style={{ marginTop: 10 }}>
         <Btn title="產生邀請碼" width={120} onPress={make} disabled={busy} />
         <Btn title="分享" kind="ghost" width={80} disabled={!invite}
-          onPress={() => invite && Share.share({ message: `${name} 邀你加入好友雷達，邀請碼：${invite.code}` })} />
+          onPress={() => invite && Share.share({ message: `${name} 邀你加入Orbito，邀請碼：${invite.code}` })} />
         <Btn title="複製" kind="ghost" width={80} disabled={!invite}
           onPress={() => invite && Clipboard.setStringAsync(invite.code).then(() => setMsg('已複製'))} />
       </Row>

@@ -1,5 +1,5 @@
 # 推上 GitHub 後，到 Actions 分頁按「Run workflow」就會在雲端打包
-# 產出：好友雷達 APK（可直接安裝）＋ AAB（上傳 Google Play 用）
+# 產出：Orbito APK（可直接安裝）＋ AAB（上傳 Google Play 用）
 name: 打包 Android
 
 on:
@@ -49,7 +49,7 @@ jobs:
 
       - uses: actions/upload-artifact@v4
         with:
-          name: friendradar-android
+          name: orbito-android
           path: |
             android/app/build/outputs/apk/release/*.apk
             android/app/build/outputs/bundle/release/*.aab

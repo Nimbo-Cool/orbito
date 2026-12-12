@@ -6,7 +6,7 @@ import { ensureUser } from './firebase';
 import { isConfigured } from './firebaseConfig';
 import { loadPrefs, MODES, type Mode } from './prefs';
 
-export const TASK = 'friendradar-location';
+export const TASK = 'orbito-location';
 let lastWrite = 0;
 let ghostNow = false;
 /** 切隱身時同步設定，讓正在路上的回報不會蓋掉隱身狀態 */
@@ -62,7 +62,7 @@ export async function startBackground(mode: Mode) {
     distanceInterval: m.meters,
     deferredUpdatesInterval: m.minutes * 60_000,
     foregroundService: {
-      notificationTitle: '好友雷達分享中',
+      notificationTitle: 'Orbito分享中',
       notificationBody: `${m.label}模式・可在 App 裡開隱身或停止`,
       notificationColor: '#5B5BF0',
       killServiceOnDestroy: false,
