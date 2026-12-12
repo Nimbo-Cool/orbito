@@ -1,8 +1,7 @@
 import { registerRootComponent } from 'expo';
 
+// 背景定位任務必須在最外層先定義，App 被系統喚醒時才找得到
+import './src/locationTask';
 import App from './App';
 
-// registerRootComponent calls AppRegistry.registerComponent('main', () => App);
-// It also ensures that whether you load the app in Expo Go or in a native build,
-// the environment is set up appropriately
 registerRootComponent(App);

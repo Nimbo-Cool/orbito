@@ -39,3 +39,7 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# 原生資料夾由 expo prebuild 產生
+/android
+/ios
